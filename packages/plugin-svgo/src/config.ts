@@ -11,6 +11,7 @@ const explorer = cosmiconfigSync('svgo', {
     '.svgorc.yml',
     'svgo.config.js',
     'svgo.config.cjs',
+    'svgo.config.mjs',
     '.svgo.yml',
   ],
   transform: (result) => result && result.config,
